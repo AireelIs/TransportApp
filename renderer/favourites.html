@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Favourite Stops - Bus ETA</title>
+  <link rel="stylesheet" href="bus.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="favourites-page">
+  <div class="favourites-container">
+    <div class="favourites-header">
+      <a href="index.html" class="back-link">← Back to Main</a>
+      <h1>Favourite Stops</h1>
+    </div>
+
+    <!-- favourites show up here -->
+    <div id="favouriteList"></div>
+
+    <!-- only shows when no favourites saved -->
+    <div id="emptyState" class="empty-favourites" style="display:none;">
+      <p>No favourite stops yet</p>
+      <a href="index.html" class="add-button">+ Add Your First Stop</a>
+    </div>
+  </div>
+
+  <script src="favourites.js"></script>
+</body>
+</html>
