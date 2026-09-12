@@ -1,7 +1,7 @@
 {
   "name": "transportapp",
   "version": "1.0.0",
-  "description": "",
+  "description": "Desktop bus ETA application built with Electron and the KMB API.",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
@@ -9,8 +9,14 @@
     "dist": "electron-builder",
     "dist:win": "electron-builder --win"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "electron",
+    "transport",
+    "bus",
+    "eta",
+    "kmb"
+  ],
+  "author": "Aireel",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
